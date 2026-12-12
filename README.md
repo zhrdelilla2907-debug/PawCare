@@ -91,6 +91,7 @@ Berikut merupakan dokumentasi tampilan halaman Profil dan Edit Profil pada aplik
 
 Berikut merupakan dokumentasi tampilan dari aplikasi PawCare.
 
+
 <table>
   <tr>
     <td align="center">
@@ -102,6 +103,7 @@ Berikut merupakan dokumentasi tampilan dari aplikasi PawCare.
       <br>Login
     </td>
   </tr>
+
   <tr>
     <td align="center">
       <img src="login1.jpeg" width="180">
@@ -112,21 +114,23 @@ Berikut merupakan dokumentasi tampilan dari aplikasi PawCare.
       <br>Beranda
     </td>
   </tr>
+
   <tr>
     <td align="center">
       <img src="artikel.jpeg" width="180">
       <br>Artikel
     </td>
-  </tr>
-  <tr>
     <td align="center">
       <img src="Profile.jpg" width="180">
-      <br>Profile
+      <br>Profil
     </td>
   </tr>
-  <td align="center">
+
+  <tr>
+    <td align="center">
       <img src="Edit-Profile.jpg" width="180">
-      <br>Edit-Profile
-  </td>
-</tr>
+      <br>Edit Profil
+    </td>
+    <td></td>
+  </tr>
 </table>
