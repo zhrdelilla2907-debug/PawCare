@@ -118,4 +118,15 @@ Berikut merupakan dokumentasi tampilan dari aplikasi PawCare.
       <br>Artikel
     </td>
   </tr>
+  <tr>
+    <td align="center">
+      <img src="Profile.jpg" width="180">
+      <br>Profile
+    </td>
+  </tr>
+  <td align="center">
+      <img src="Edit-Profile.jpg" width="180">
+      <br>Edit-Profile
+  </td>
+</tr>
 </table>
