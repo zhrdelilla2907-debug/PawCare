@@ -39,7 +39,55 @@ Berikut langkah-langkah untuk menjalankan aplikasi PawCare pada perangkat Androi
 6. Setelah proses instalasi selesai, buka aplikasi PawCare.
 7. Aplikasi siap digunakan.
 
-## 5. Tangkapan Layar Aplikasi
+## Fitur Profil PawCare
+
+Aplikasi Android PawCare merupakan aplikasi perawatan kucing yang dikembangkan menggunakan Kotlin, XML Layout, Android Studio, dan Gradle. Pada fitur Profil, pengguna dapat melihat dan mengelola informasi akun serta menyesuaikan profil sesuai kebutuhan.
+
+Teknologi & Komponen Utama
+
+- Bahasa Pemrograman: Kotlin
+- User Interface: XML Layout
+- Pengembangan Aplikasi: Android Studio
+- Penyimpanan Data Lokal: SharedPreferences
+- Pemilihan Foto: Gallery Picker
+- Komponen Activity:
+  - "ProfileActivity.kt"
+  - "EditProfileActivity.kt"
+- Layout:
+  - "activity_profile.xml"
+  - "activity_edit_profile.xml"
+
+## 1. Fitur Utama Profil
+
+1. Halaman Profil
+
+Menampilkan informasi pengguna berupa nama dan email yang digunakan pada aplikasi PawCare.
+
+2. Edit Profil
+
+Pengguna dapat mengubah nama profil melalui halaman edit profil.
+
+3. Ubah Foto Profil
+
+Pengguna dapat memilih foto profil dari galeri perangkat Android.
+
+4. Penyimpanan Data
+
+Data nama dan foto profil disimpan secara lokal menggunakan SharedPreferences sehingga perubahan tetap tersimpan ketika aplikasi dibuka kembali.
+
+## 2. Cara Menjalankan Aplikasi
+
+1. Buka folder proyek PawCare di Android Studio.
+2. Pastikan proses Gradle Sync selesai.
+3. Hubungkan perangkat Android menggunakan USB Debugging atau gunakan emulator.
+4. Klik tombol Run di Android Studio.
+5. Buka aplikasi PawCare dan masuk ke halaman Profil melalui navigasi aplikasi.
+
+## 3. Tampilan Fitur Profil
+
+Berikut merupakan dokumentasi tampilan halaman Profil dan Edit Profil pada aplikasi PawCare.
+
+## Tangkapan Layar Aplikasi
 
 Berikut merupakan dokumentasi tampilan dari aplikasi PawCare.
 
